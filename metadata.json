@@ -1,0 +1,6 @@
+{
+  "name": "BRWN TOWN Streetwear Showcase",
+  "description": "Interactive design system and streetwear collection preview for BRWN TOWN, a premium Indian street fashion label.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
